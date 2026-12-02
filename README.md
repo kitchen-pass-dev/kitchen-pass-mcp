@@ -1,5 +1,7 @@
 # Kitchen Pass MCP server
 
+[![kitchen-pass-dev/kitchen-pass-mcp MCP server](https://glama.ai/mcp/servers/kitchen-pass-dev/kitchen-pass-mcp/badges/score.svg)](https://glama.ai/mcp/servers/kitchen-pass-dev/kitchen-pass-mcp)
+
 
 Kitchen Pass answers cooking questions from a head chef's rules: scale a recipe, work out yield and cost, how much to buy, why a dish went wrong, what to use instead, gluten-free bread, a dish's menu price, menu engineering from sales, food quantities for a function, a whole-menu review, and what goes with a dish. This server makes those answers available as tools in MCP hosts such as Claude Code and Claude Desktop. It runs on your own machine and pays per answer in USDC with [x402](https://www.x402.org/), from a wallet you control, within spend caps you set.
 
