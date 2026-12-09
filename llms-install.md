@@ -18,7 +18,7 @@ Add this server to the host's MCP settings:
   "mcpServers": {
     "kitchen-pass": {
       "command": "npx",
-      "args": ["-y", "kitchen-pass-mcp@0.4.0"],
+      "args": ["-y", "kitchen-pass-mcp@0.4.1"],
       "env": {
         "KITCHEN_PASS_NETWORK": "base-sepolia"
       }

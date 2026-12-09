@@ -5,7 +5,7 @@ import { homedir } from "node:os";
 import { isAbsolute, join } from "node:path";
 import { PRICES } from "./listing.js";
 
-export const VERSION = "0.3.0";
+export const VERSION = "0.4.1"; // must equal package.json and server.json (test/config.test.ts)
 export const USER_AGENT_HEADER = { "x-kitchen-pass-client": `mcp/${VERSION}` } as const;
 
 export type NetworkName = "base" | "base-sepolia";

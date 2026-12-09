@@ -69,7 +69,7 @@ Then use `node /path/to/kitchen-pass-mcp.mjs` as the command below.
 **From npm**, always pin the exact version. An unpinned `npx -y` would run whatever is published next.
 
 ```sh
-npx -y kitchen-pass-mcp@0.4.0
+npx -y kitchen-pass-mcp@0.4.1
 ```
 
 ### 1. Make a key file
@@ -95,7 +95,7 @@ claude mcp add --scope local kitchen-pass \
   -e KITCHEN_PASS_PAYER_KEY_FILE=/path/to/kitchen-pass-payer.key \
   -e KITCHEN_PASS_MAX_SPEND_PER_SESSION=0.10 \
   -e KITCHEN_PASS_MAX_SPEND_PER_DAY=0.50 \
-  -- npx -y kitchen-pass-mcp@0.4.0
+  -- npx -y kitchen-pass-mcp@0.4.1
 ```
 
 **Claude Desktop** (`claude_desktop_config.json`):
@@ -105,7 +105,7 @@ claude mcp add --scope local kitchen-pass \
   "mcpServers": {
     "kitchen-pass": {
       "command": "npx",
-      "args": ["-y", "kitchen-pass-mcp@0.4.0"],
+      "args": ["-y", "kitchen-pass-mcp@0.4.1"],
       "env": {
         "KITCHEN_PASS_NETWORK": "base-sepolia",
         "KITCHEN_PASS_PAYER_KEY_FILE": "/path/to/kitchen-pass-payer.key",
