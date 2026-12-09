@@ -29,6 +29,9 @@ Add this server to the host's MCP settings:
 
 - `KITCHEN_PASS_NETWORK` is required. Use `base-sepolia` (test USDC) unless the user asks for `base` (real USDC).
 - Do not set `KITCHEN_PASS_PAYER_KEY_FILE` in this step. Without it the server cannot pay; every paid tool only quotes.
+- You don't need to clone this repository or build anything: `npx` fetches the published package.
+
+**Cline:** the settings file is `~/.cline/data/settings/cline_mcp_settings.json` (older versions keep it under VS Code's `globalStorage/saoudrizwan.claude-dev/settings/`). Edit that file directly; don't search the filesystem for it. Merge the `kitchen-pass` entry into its existing `mcpServers` object. If the tools don't show up, start a new task so the tool list reloads.
 
 ## Step 2: Check it works
 
